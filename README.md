@@ -6,11 +6,15 @@ Peter wakes in Emerald Hollow to a journey that ends in a five-minute race to re
 
 ## Play on Windows
 
+[Download the Cinematic Edition for Windows](https://github.com/shahariarfahimdev/The-Last-Five-Minutes/releases/download/v1.0.0/The-Last-Five-Minutes-Windows.zip) · [Release notes](https://github.com/shahariarfahimdev/The-Last-Five-Minutes/releases/tag/v1.0.0)
+
 1. Extract the entire Windows game ZIP.
 2. Open the `TheLastFiveMinutes` folder and launch `Game.exe`. `Play.cmd` is an alternate launcher.
 3. Choose **New Game** to see the opening and generate a fresh chamber code.
 
 Keep the files from the archive together. The Windows build includes its own NW.js runtime.
+
+![The Last Five Minutes Cinematic Edition title screen](docs/screenshots/title-screen.png)
 
 | Action | Control |
 | --- | --- |
