@@ -4,6 +4,14 @@
 
 Peter wakes in Emerald Hollow to a journey that ends in a five-minute race to restore the Heart. Explore the village, recover four digits from waymarks along the route, and use what you learned to unlock the Final Chamber. Start a new game and the chamber code changes.
 
+## Play online
+
+**[Launch The Last Five Minutes — Browser Edition](https://shahariarfahimdev.github.io/The-Last-Five-Minutes/)**
+
+No installation required. Open the game in a modern browser and choose **New Game**. The GitHub Pages deployment has succeeded; full browser gameplay testing is pending.
+
+[Deployment status](https://github.com/shahariarfahimdev/The-Last-Five-Minutes/actions/workflows/pages.yml) · [Report a bug](https://github.com/shahariarfahimdev/The-Last-Five-Minutes/issues)
+
 ## Play on Windows
 
 [Download the Cinematic Edition for Windows](https://github.com/shahariarfahimdev/The-Last-Five-Minutes/releases/download/v1.0.0/The-Last-Five-Minutes-Windows.zip) · [Release notes](https://github.com/shahariarfahimdev/The-Last-Five-Minutes/releases/tag/v1.0.0)
@@ -57,9 +65,13 @@ Manual saves are available outside the timed attempt. Retry Final Chamber restor
 
 ## Browser deployment
 
-Browser hosting requires the complete RPG Maker MV web export, including index.html, engine scripts, images, audio, fonts and map data. The source snapshot alone is not playable. Place the authorized web export in `web/`. For local testing, run `python -m http.server 8080 --directory web` and open http://localhost:8080. For Vercel, select Other, root directory web, no build or install command, and output directory `.`. For GitHub Pages, publish the web directory using a Pages Actions workflow.
+The browser export is included in `web/`, with its own entry point and runtime assets. GitHub Pages uses GitHub Actions to publish that directory. For local testing, run `python -m http.server 8080 --directory web` and open http://localhost:8080. For Vercel, select Other, root directory web, no build or install command, and output directory `.`. For GitHub Pages, publish the web directory using a Pages Actions workflow.
 
-Browser deployment links will be added once the hosted builds are verified.
+GitHub Pages: [Launch browser edition](https://shahariarfahimdev.github.io/The-Last-Five-Minutes/). Vercel deployment is pending; `web/vercel.json` contains the static hosting configuration.
+
+## Developer
+
+**Shahariar Fahim** · [GitHub profile](https://github.com/shahariarfahimdev)
 
 ## Credits
 
