@@ -39,6 +39,28 @@ The project uses RPG Maker MV 1.6.3 with JavaScript plugins and JSON map data. `
 
 Use `js/plugins/` to explore the gameplay code and `data/` to inspect map layouts and events. `Map001.json` is Emerald Hollow and `Map007.json` through `Map012.json` are the village interiors. To edit or playtest, open the original full project in RPG Maker MV. The source snapshot requires that full project to run in the editor.
 
+
+## Player guide
+
+- Read Peter's bedside journal and travel satchel, then visit the Elder at the central shrine.
+- Speak to cottage residents for supplies, combat lessons and clues. The village well restores HP and MP.
+- Open Journal and Maps frequently. Four numbered waymarks reveal a randomized chamber PIN, also recorded under Item > Key Item.
+- Attack uses your weapon; Magic and Techniques consume their indicated resources. Guard reduces damage and recovers MP. Use Item or the field Heal command to recover.
+- Cross the bridge in Tiger's Territory, follow Forest Trail waymarks and bring the cavern calibration.
+- In Shadow Cave, interact with an orange brazier to light the torch. Pull the west counterweight lever before the east. The Dusk Sentinel guards the final digit.
+
+### Final chamber rules
+
+The five-minute countdown begins after the Engineer's briefing. Exploration and combat decisions consume time; menus, cutscenes and locked battle animations pause it. Incorrect seal answers cost 45 seconds; incorrect relay answers cost 30 seconds. Open the seal, restore three generators, reproduce the signal recorded in the Journal, defeat the Chronos Guardian, vent the core and restore the Heart.
+
+Manual saves are available outside the timed attempt. Retry Final Chamber restores the entry state and supplies. After victory, use the return relay and visit the Elder.
+
+## Browser deployment
+
+Browser hosting requires the complete RPG Maker MV web export, including index.html, engine scripts, images, audio, fonts and map data. The source snapshot alone is not playable. Place the authorized web export in `web/`. For local testing, run `python -m http.server 8080 --directory web` and open http://localhost:8080. For Vercel, select Other, root directory web, no build or install command, and output directory `.`. For GitHub Pages, publish the web directory using a Pages Actions workflow.
+
+Browser deployment links will be added once the hosted builds are verified.
+
 ## Credits
 
 **Game design and development** by Shahariar Fahim. The game uses RPG Maker MV with stock engine assets and game-specific illustrations, including AI-assisted portraits, battle artwork, sprites, and title art.
