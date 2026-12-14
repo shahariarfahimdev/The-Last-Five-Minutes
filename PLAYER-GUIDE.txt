@@ -1,0 +1,64 @@
+THE LAST FIVE MINUTES — CINEMATIC EDITION
+An RPG Maker MV adventure by Shahariar Fahim
+
+PLAY ON WINDOWS
+Extract the entire ZIP into a folder. Open Game.exe inside the extracted
+TheLastFiveMinutes folder. Play.cmd is an alternate launcher. Choose
+New Game to see Peter's opening and generate a fresh chamber code.
+
+CONTROLS
+Arrow keys move. Hold Shift to dash. Enter, Z, or Space confirms and
+interacts. Esc or X opens the field menu or goes back. You can click or
+tap destinations, commands, and the dialogue skip prompt when available.
+Settings includes separate audio levels and the Reduce Flashes option.
+
+YOUR FIRST MORNING
+Peter wakes in his house. Read the bedside journal, check the travel
+satchel, and take the south door. The Elder is at the central shrine.
+Enter the cottages and speak to their residents for supplies, combat
+lessons, and route clues. The village well restores HP and MP.
+
+JOURNAL AND MAPS
+Open Journal for current objectives, conversations, discoveries,
+combat lessons, and puzzle clues. Open Maps to see the route, area
+progress, and the chamber floor plan. Four numbered waymarks fill the
+Chamber PIN Note under Item > Key Item. The Journal also records the
+digits. The PIN changes each time you start a new game.
+
+COMBAT AND HEALING
+Attack uses your weapon. Magic and Techniques use the resources shown
+beside each ability. Guard reduces damage and recovers MP. Item uses
+supplies from your inventory. Use Healing Potions from Item outside
+battle whenever you have them, or use the field menu's Heal command.
+Find or earn supplies as you explore. Watch enemy cues and let a heavy
+strike pass before committing to a counterattack.
+
+THE ROAD TO THE CHAMBER
+Cross the bridge in Tiger's Territory. Follow the Forest Trail waymarks
+to the cave entrance. Bring the cavern calibration with you. In Shadow
+Cave, face the orange brazier beside the stairs and press Enter to
+light your torch. Any orange brazier works without collecting supplies.
+Follow the lights, then pull the west counterweight lever before the
+east. Each turns green once latched. The Dusk Sentinel guards the last digit.
+
+THE FIVE-MINUTE CHAMBER
+Read the Engineer's briefing. The clock starts when control returns
+to Peter. Time runs during exploration and combat decisions, and
+pauses during menus, cutscenes, and locked battle animations.
+A wrong seal answer costs 45 seconds. A wrong relay costs 30 seconds.
+Open the ancient seal, restore all three generators, and reproduce
+the signal shown by the panel. The Journal keeps the relay sequence.
+Defeat the Chronos Guardian, vent the core, and restore the Heart.
+
+SAVES, RETRY, AND HOMECOMING
+The field menu allows manual saving outside the timed attempt.
+Continue Game opens your manual saves or resumes the latest automatic
+checkpoint if there are no manual saves. If the chamber attempt fails, Retry Final
+Chamber returns you to its entry state with the original entry supplies.
+After restoring the Heart, use the return relay and walk to the Elder.
+The credits lead to your results and options to explore or restart.
+
+EDIT THE GAME
+Open Game.rpgproject in RPG Maker MV. The folder includes the map data,
+scripts, artwork, audio, and the Windows player. The exterior village
+is Map001, and Maps 007 through 012 are the village interiors.
