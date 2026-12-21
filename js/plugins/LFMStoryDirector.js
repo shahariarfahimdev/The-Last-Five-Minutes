@@ -12,8 +12,8 @@
         closing: [
             ["","When the bells rang again, people left their doors open."],
             ["PETER'S JOURNAL","I thought I had to save the village. I didn't know how much of it I would carry with me."],
-            ["THE LAST FIVE MINUTES","A game by Shahariar Fahim"],
-            ["CREDITS","RPG Maker MV engine and assets. Project illustrations include ImageGen artwork. Codex assisted with the final release. See credits.txt."]
+            ["THE LAST FIVE MINUTES","Project direction by Shahariar Fahim"],
+            ["CREDITS","OpenAI Codex built and revised the game using RPG Maker MV. Artwork includes MV assets and OpenAI ImageGen illustrations. See credits.txt for all sources."]
         ]
     };
 
@@ -126,8 +126,8 @@
         controls: ["Controls","Move with the arrow keys or tap a destination. Hold Shift to run.",
             "Use Enter or Z to interact and advance. Escape or X opens the menu, goes back, or skips the story cinematics.",
             "Journal and Maps are in the pause menu. Select a Journal tab again to turn its page. Touch works where supported."],
-        credits: ["Credits","The Last Five Minutes","Game by Shahariar Fahim. Built with RPG Maker MV.",
-            "RPG Maker MV assets and project artwork, including ImageGen illustrations. Codex assisted with the final release. See credits.txt."]
+        credits: ["Credits","The Last Five Minutes","Project direction by Shahariar Fahim. OpenAI Codex built and revised the game in RPG Maker MV.",
+            "MV plugins by the RM CoreScript team and nz_prism. Art includes MV assets and OpenAI ImageGen illustrations. See credits.txt."]
     };
     var pageKey = "help";
     function TitlePage() { this.initialize.apply(this,arguments); }

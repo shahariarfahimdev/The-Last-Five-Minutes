@@ -42,4 +42,4 @@ The root contains a source snapshot. Use the full private project for editing in
 
 An automated Windows playthrough reached the homecoming, credits and results. Testing on a separate PC without the editor and a complete browser playthrough remain open. The Windows archive is distributed separately. This branch has no new public release.
 
-Shahariar Fahim developed the project with RPG Maker MV. The game includes stock MV resources, project artwork and ImageGen contributions. Codex assisted with release fixes, testing and documentation. See [credits](credits.txt) for component sources and attribution limits and [the notice](NOTICE.md) for engine terms.
+Shahariar Fahim directed the project. OpenAI Codex built and revised the game in RPG Maker MV, including its custom plugins and events. The game includes stock MV resources, project artwork and ImageGen contributions. Codex also performed automated testing and prepared the documentation. See [credits](credits.txt) for component sources and attribution limits and [the notice](NOTICE.md) for engine terms.

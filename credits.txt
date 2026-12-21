@@ -1,19 +1,149 @@
 THE LAST FIVE MINUTES — CINEMATIC EDITION
-Windows release v1.0.0-final
-CST 4701 — Game Programming, Fall 2026
+CST 4701 Game Programming · Fall 2026 · Windows v1.0.0-final
+New York City College of Technology, CUNY
 
-PROJECT DEVELOPMENT
+PROJECT DIRECTION AND DEVELOPMENT
 
-Game design and development
-Shahariar Fahim, New York City College of Technology
-Project repository
-https://github.com/shahariarfahimdev/The-Last-Five-Minutes
+Shahariar Fahim directed the project and requested changes throughout
+development. OpenAI Codex built the game under
+his direction and implemented successive revisions. That work included
+the RPG Maker MV project, map events, dialogue, puzzles, combat, interface
+and eleven project-specific JavaScript plugins. Codex also prepared the
+Windows release, ran automated tests, captured gameplay and prepared the
+design document, presentation, speaker notes and source records.
 
-The game’s maps, event dialogue, puzzles and battle data come from the
-Cinematic Edition project. The release builds on the project’s existing
-JavaScript and Windows package.
+OpenAI ImageGen contributed artwork as detailed below. The records do
+not identify a specific model version for the earlier work.
+OpenAI Codex  https://openai.com/codex/
+OpenAI image generation  https://openai.com/index/image-generation-api/
+Project repository  https://github.com/shahariarfahimdev/The-Last-Five-Minutes
 
-ENGINE AND ASSETS
+HOW TO CHECK THE SOURCES
+
+The Windows package contains the actual scripts under js/plugins/ and
+the active list in js/plugins.js. Source_Index.txt lists the packaged
+files by origin. The links below identify archived project copies. The
+local files include later changes. The original artwork record is
+ART-NOTES.txt in the supplied development archive.
+
+PLUGINS IN LOAD ORDER
+
+01–02  RPG Maker MV supplied these two plugins. Both files match the
+installed NewData distribution byte for byte. Their source headers give
+the author names. Neither file includes separate license terms. The
+links point to copies in the project’s browser export. See the MV terms
+below for the original software distribution.
+
+01. Community_Basic.js
+    Screen size, rendering, image cache and dash preferences.
+    Header credit — RM CoreScript team
+    Source — RPG Maker MV, NewData/js/plugins/Community_Basic.js
+    Unmodified MV file.
+    https://github.com/shahariarfahimdev/The-Last-Five-Minutes/blob/147f81bd72f6448cd959b10a57a05306dfe8c667/web/js/plugins/Community_Basic.js
+
+02. CustomLogo.js  v1.0.0
+    Skippable RPG Maker logo at launch.
+    Header credit — nz_prism
+    Source — RPG Maker MV, NewData/js/plugins/CustomLogo.js
+    Unmodified MV file.
+    https://github.com/shahariarfahimdev/The-Last-Five-Minutes/blob/147f81bd72f6448cd959b10a57a05306dfe8c667/web/js/plugins/CustomLogo.js
+
+03–13  OpenAI Codex implemented these project scripts under Shahariar
+Fahim’s direction, according to his account of development. All eleven
+appear in the first available source snapshot. The first two headers
+credit the project itself. The other nine name no individual author.
+The files specify no separate versions, download sites or licenses.
+The source links point to the earliest copies available in Git.
+
+03. LastFiveMinutesMV.js
+    Dialogue portraits, staged battles, chamber clock and retry.
+    Header credit — The Last Five Minutes
+    Source — The Last Five Minutes, Cinematic Edition project
+    Codex revised this file for the final release.
+    https://github.com/shahariarfahimdev/The-Last-Five-Minutes/blob/8fc85f69ccbdb60ab7c56d6879cfdf8eccda438f/js/plugins/LastFiveMinutesMV.js
+
+04. LFMQuest.js
+    Waymark discoveries, PIN entry and character guidance.
+    Header credit — The Last Five Minutes
+    Source — The Last Five Minutes, Cinematic Edition project
+    Same script as the project snapshot, ignoring line endings.
+    https://github.com/shahariarfahimdev/The-Last-Five-Minutes/blob/8fc85f69ccbdb60ab7c56d6879cfdf8eccda438f/js/plugins/LFMQuest.js
+
+05. LFMCombat.js
+    Battle targeting and damage feedback.
+    Header credit — No author named in the header.
+    Source — The Last Five Minutes, Cinematic Edition project
+    Same script as the project snapshot, ignoring line endings.
+    https://github.com/shahariarfahimdev/The-Last-Five-Minutes/blob/8fc85f69ccbdb60ab7c56d6879cfdf8eccda438f/js/plugins/LFMCombat.js
+
+06. LFMForest.js
+    Tiger patrol, tracks and forest guides.
+    Header credit — No author named in the header.
+    Source — The Last Five Minutes, Cinematic Edition project
+    Same script as the project snapshot, ignoring line endings.
+    https://github.com/shahariarfahimdev/The-Last-Five-Minutes/blob/8fc85f69ccbdb60ab7c56d6879cfdf8eccda438f/js/plugins/LFMForest.js
+
+07. LFMBattleInterface.js
+    Battle commands, turn display, enemy portraits and gauges.
+    Header credit — No author named in the header.
+    Source — The Last Five Minutes, Cinematic Edition project
+    Codex revised this file for the final release.
+    https://github.com/shahariarfahimdev/The-Last-Five-Minutes/blob/8fc85f69ccbdb60ab7c56d6879cfdf8eccda438f/js/plugins/LFMBattleInterface.js
+
+08. LFMRoute.js
+    World map, chamber plan, progress and field healing.
+    Header credit — No author named in the header.
+    Source — The Last Five Minutes, Cinematic Edition project
+    Same script as the project snapshot, ignoring line endings.
+    https://github.com/shahariarfahimdev/The-Last-Five-Minutes/blob/8fc85f69ccbdb60ab7c56d6879cfdf8eccda438f/js/plugins/LFMRoute.js
+
+09. LFMHollow.js
+    Village lighting, lanterns and title lettering.
+    Header credit — No author named in the header.
+    Source — The Last Five Minutes, Cinematic Edition project
+    Same script as the project snapshot, ignoring line endings.
+    https://github.com/shahariarfahimdev/The-Last-Five-Minutes/blob/8fc85f69ccbdb60ab7c56d6879cfdf8eccda438f/js/plugins/LFMHollow.js
+
+10. LFMChronicle.js
+    Journal, checkpoints and end-of-game statistics.
+    Header credit — No author named in the header.
+    Source — The Last Five Minutes, Cinematic Edition project
+    Codex revised this file for the final release.
+    https://github.com/shahariarfahimdev/The-Last-Five-Minutes/blob/8fc85f69ccbdb60ab7c56d6879cfdf8eccda438f/js/plugins/LFMChronicle.js
+
+11. LFMJourney.js
+    Bridge, cave mechanisms, chamber puzzles and homecoming.
+    Header credit — No author named in the header.
+    Source — The Last Five Minutes, Cinematic Edition project
+    Same script as the project snapshot, ignoring line endings.
+    https://github.com/shahariarfahimdev/The-Last-Five-Minutes/blob/8fc85f69ccbdb60ab7c56d6879cfdf8eccda438f/js/plugins/LFMJourney.js
+
+12. LFMStoryDirector.js
+    Opening, closing, credits, settings and title menu.
+    Header credit — No author named in the header.
+    Source — The Last Five Minutes, Cinematic Edition project
+    Codex revised this file for the final release.
+    https://github.com/shahariarfahimdev/The-Last-Five-Minutes/blob/8fc85f69ccbdb60ab7c56d6879cfdf8eccda438f/js/plugins/LFMStoryDirector.js
+
+13. LFMAscension.js
+    Skill progression, cooldowns and Guardian phases.
+    Header credit — No author named in the header.
+    Source — The Last Five Minutes, Cinematic Edition project
+    Codex revised this file for the final release.
+    https://github.com/shahariarfahimdev/The-Last-Five-Minutes/blob/8fc85f69ccbdb60ab7c56d6879cfdf8eccda438f/js/plugins/LFMAscension.js
+
+MAPS, STORY AND DATABASE
+
+The project archive supplies the maps, dialogue, encounter definitions,
+puzzles and game settings in data/. Map001 through Map012 and MapInfos
+also appear in the initial project snapshot. The release revises the
+chamber instructions in Map005 and Corin’s dialogue in Map012.
+https://github.com/shahariarfahimdev/The-Last-Five-Minutes/tree/8fc85f69ccbdb60ab7c56d6879cfdf8eccda438f/data
+
+Animations.json, Armors.json and Tilesets.json match RPG Maker MV
+NewData. Other game tables may also retain standard MV entries.
+
+ENGINE, STOCK GRAPHICS AND AUDIO
 
 Made with RPG Maker MV.
 ©Gotcha Gotcha Games Inc./YOJI OJIMA 2015
@@ -42,7 +172,7 @@ Windows package also carries the three stock Ship tracks referenced in
 the system database. The files establish the MV collection as their
 source. Individual performer and composer credits are unverified.
 
-PROJECT ILLUSTRATIONS AND AI ASSISTANCE
+PROJECT ART AND REFERENCE MATERIAL
 
 The project’s ART-NOTES.txt credits OpenAI ImageGen for the following art.
 
@@ -53,43 +183,42 @@ The project’s ART-NOTES.txt credits OpenAI ImageGen for the following art.
   LFM_StoryFaces.png                    Elder and Engineer portraits
   $LFM_Deer.png, $LFM_Monkey.png        Deer and macaque movement
 
-Peter’s dialogue portrait uses a character reference supplied with the
-project. Its original artist and separate license are unverified. Other
-graphics, including the route atlas, chamber plan, gates and remaining
-animal sprites, come from the submitted project. Their individual artists
-and separate licenses are unverified. The project’s repository preserves
-the same image files.
+The portrait sheet combines several images. The project notes say that
+Peter’s portrait uses a supplied character reference. Its original artist,
+source URL and reuse terms could not be established. The notes specifically
+identify the Elder and Engineer portraits as ImageGen work. The Dusk
+Sentinel and Chronos Guardian share the Guardian battle illustration.
 
-OpenAI Codex assisted with the release audit, JavaScript and event fixes,
-Windows runtime repair, automated playtesting, screenshot capture and
-preparation of the guide, credits, presentation and design document.
-Earlier AI involvement in individual scripts is unverified.
+The remaining 24 files below come from the supplied project. Each matches
+the browser export. Their individual artists, creation methods and any
+separate reuse terms are undocumented. The project history establishes
+where these copies came from, but cannot identify earlier art sources.
+https://github.com/shahariarfahimdev/The-Last-Five-Minutes/tree/147f81bd72f6448cd959b10a57a05306dfe8c667/web/img
 
-PLUGINS
-
-RPG Maker MV supplies these two plugins in NewData/js/plugins/.
-The installed copies carry their authors’ headers. Neither header specifies
-a separate license.
-
-  Community_Basic.js       RM CoreScript team, display and cache settings
-  CustomLogo.js v1.0.0     nz_prism, startup logo
-
-The following scripts come from the project’s js/plugins/ directory.
-LastFiveMinutesMV.js and LFMQuest.js credit “The Last Five Minutes” in
-their headers. The remaining scripts carry no individual author credit.
-The project files provide no separate version or license for these scripts.
-
-  LastFiveMinutesMV.js     Dialogue, countdown and chamber retry
-  LFMQuest.js              Waymarks, keypad and guides
-  LFMCombat.js             Target selection and battle effects
-  LFMForest.js             Tiger movement, tracks and guides
-  LFMBattleInterface.js    Turn order, commands and gauges
-  LFMRoute.js              Maps, area progress and Heal
-  LFMHollow.js             Village lighting and title lettering
-  LFMChronicle.js          Journal, checkpoints and results
-  LFMJourney.js            Cave mechanisms, seal and relay signal
-  LFMStoryDirector.js      Cinematics, title pages and settings
-  LFMAscension.js          Skills, cooldowns and Guardian phases
+  img/characters/!$ForestFence.png
+  img/characters/!$ForestGate.png
+  img/characters/!$IronGate.png
+  img/characters/!$LFM_CaveMouth.png
+  img/characters/!$StoneGate.png
+  img/characters/!$TimberFence.png
+  img/characters/!$TimberGate.png
+  img/characters/$CaveSnake.png
+  img/characters/$CrystalGuardian.png
+  img/characters/$ForestTiger.png
+  img/characters/$LFM_Bird.png
+  img/characters/$LFM_Boar.png
+  img/characters/$LFM_CaveBat.png
+  img/characters/$LFM_Hare.png
+  img/characters/$LFM_TigerTracks.png
+  img/characters/$SealAmber.png
+  img/characters/$SealBlue.png
+  img/characters/$SealGreen.png
+  img/characters/$SealRed.png
+  img/characters/$Shadowfang.png
+  img/enemies/ForestTiger.png
+  img/enemies/Shadowfang.png
+  img/pictures/LFM_ChamberFloor.png
+  img/pictures/LFM_RouteAtlas.png
 
 FONTS
 
@@ -98,7 +227,8 @@ Copyright(c) 2014 M+ FONTS PROJECT
 MV NewData, fonts/mplus-1m-regular.ttf
 Legacy mplus Font License, https://spdx.org/licenses/mplus.html
 
-The title and story cards request Georgia from the player’s system.
+The title and story cards request Georgia by Matthew Carter from the
+player’s system. https://learn.microsoft.com/en-us/typography/font-list/georgia
 The game distributes only the M+ font file.
 
 WINDOWS PLAYER AND JAVASCRIPT LIBRARIES
@@ -109,8 +239,8 @@ https://nwjs.io/blog/v0.29.0/
 See credits.html beside Game.exe for bundled component notices.
 
 The following MIT notices cover their respective projects. For libraries
-without version headers, the links identify upstream projects. Exact
-upstream revisions of those installed files remain unverified.
+without a release number below, links identify the upstream project.
+The exact version of pixi-tilemap remains unconfirmed.
 
 RPG Maker MV CoreScript
 Copyright (c) 2015 KADOKAWA CORPORATION./YOJI OJIMA
@@ -126,15 +256,18 @@ PixiJS v4.5.4, js/libs/pixi.js
 Copyright (c) 2013-2016 Mathew Groves, Chad Engler
 https://raw.githubusercontent.com/pixijs/pixijs/v4.5.4/LICENSE
 
-pixi-tilemap and pixi-picture, js/libs/
+pixi-tilemap and pixi-picture (matches 1.1.0), js/libs/
 Copyright (c) 2015 Ivan Popelyshev
 https://raw.githubusercontent.com/pixijs/pixi-tilemap/master/LICENSE
 https://raw.githubusercontent.com/pixijs/pixi-picture/master/LICENSE
+https://registry.npmjs.org/pixi-picture/-/pixi-picture-1.1.0.tgz
 
 FPSMeter 0.3.1, Darsain, js/libs/fpsmeter.js
 https://github.com/darsain/fpsmeter
 
-iphone-inline-video and its embedded intervalometer, Federico Brigante
+iphone-inline-video (matches 1.9.6) and its embedded intervalometer
+Copyright (c) 2016 Federico Brigante
+https://registry.npmjs.org/iphone-inline-video/-/iphone-inline-video-1.9.6.tgz
 js/libs/iphone-inline-video.browser.js
 https://github.com/fregante/iphone-inline-video
 https://github.com/fregante/intervalometer
@@ -159,16 +292,29 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
-Additional library
-LZ-String by pieroxy, js/libs/lz-string.js, from MV NewData.
-The bundled minified file omits its version and license. Upstream changed
-licenses at 1.4.5, so the exact license for this copy remains unverified.
-https://github.com/pieroxy/lz-string/blob/master/CHANGELOG.md
+LZ-String 1.3.6, js/libs/lz-string.js
+Copyright (c) 2013 Pieroxy. WTFPL version 2.
+The MV copy matches libs/lz-string.min.js in the 1.3.6 npm package
+after trimming surrounding whitespace. See LICENSE.txt in that package.
+https://www.npmjs.com/package/lz-string/v/1.3.6
+https://registry.npmjs.org/lz-string/-/lz-string-1.3.6.tgz
 
-DOCUMENTATION AND TUTORIALS
+DOCUMENTATION AND COURSE MATERIALS
 
-The final review consulted RPG Maker MV Help and the software notices
-above. The project records identify no specific development tutorial.
+The course supplied the Final Game Design Doc Template and assignment
+instructions. The screenshots in the design document and presentation
+were captured from the running Windows game. Project art also appears
+on the cover and slides. The following RPG Maker MV Help pages supported
+final verification. No specific third-party tutorial was identifiable
+from the supplied development records.
+
+Playing Your Game
 https://rpgmakerofficial.com/product/MV_Help/page/01_06.html
-https://rpgmakerofficial.com/product/MV_Help/page/01_11_04.html
+Map Event Creation and Controls
+https://rpgmakerofficial.com/product/MV_Help/page/01_09_02.html
+Plugin Specifications
+https://rpgmakerofficial.com/product/MV_Help/page/01_11_03.html
+Enabling Plugins
 https://rpgmakerofficial.com/product/MV_Help/page/01_11_09.html
+Output Formats
+https://rpgmakerofficial.com/product/MV_Help/page/01_11_04.html
