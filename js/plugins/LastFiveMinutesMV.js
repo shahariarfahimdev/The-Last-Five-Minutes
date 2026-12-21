@@ -108,7 +108,7 @@
         });
         if (index === -1) return null;
         var step = chamberObjectives[index];
-        var marker = step[3] === undefined ? step[1] : [20,21,22][LFM.relayOrder()[step[3]]];
+        var marker = step[4] === undefined ? step[1] : [20,21,22][LFM.relayOrder()[step[4]]];
         return {number:index+1,total:chamberObjectives.length,eventId:marker,
             title:step[2],hint:step[3]};
     };
@@ -262,12 +262,14 @@
     };
 
     function addClock(scene) {
-        var clock = new Window_Base(Graphics.boxWidth-154,0,154,60);
+        var clock = new Window_Base(Graphics.boxWidth-154,scene instanceof Scene_Menu ? 184 : 0,154,60);
         clock.opacity = 185;
         clock._lfmSecond = -1;
         clock.update = function() {
             Window_Base.prototype.update.call(this);
-            this.visible = active();
+            this.visible = active() && (scene instanceof Scene_Map ||
+                scene instanceof Scene_Menu || (scene instanceof Scene_Battle &&
+                !scene._skillWindow.visible && !scene._itemWindow.visible));
             if (!this.visible) return;
             var second = Math.ceil(remaining()/1000);
             if (second === this._lfmSecond) return;
@@ -278,12 +280,11 @@
             this.drawText(("0"+Math.floor(second/60)).slice(-2)+":"+("0"+second%60).slice(-2),
                 0,-6,this.contentsWidth(),"center");
         };
-        var warningX = scene instanceof Scene_Battle ? 14 : Graphics.boxWidth-421;
-        var warning = new Window_Base(warningX,66,421,54);
+        var warning = new Window_Base(Graphics.boxWidth-421,66,421,54);
         warning.opacity = 180;
         warning.update = function() {
             Window_Base.prototype.update.call(this);
-            this.visible = active() && now() < game()._lfmWarningUntil;
+            this.visible = scene instanceof Scene_Map && clock.visible && now() < game()._lfmWarningUntil;
             if (this.visible && this._lfmMessage !== game()._lfmWarningText) {
                 this._lfmMessage = game()._lfmWarningText;
                 this.contents.clear();
@@ -294,6 +295,16 @@
         };
         clock.hide();warning.hide();
         scene.addWindow(clock);scene.addWindow(warning);
+        if (scene instanceof Scene_Map) {
+            // MV captures the map as a blurred background when opening a menu.
+            // Keep the live HUD out of that still image.
+            var terminate = scene.terminate;
+            scene.terminate = function() {
+                clock.hide();
+                warning.hide();
+                terminate.call(this);
+            };
+        }
     }
 
     function countdownCanRun(manager) {
@@ -632,7 +643,7 @@
             raw = raw.replace(speakerPrefix, "");
         }
         var text = this.convertEscapeCharacters(raw);
-        this._textState = { index: 0, text: speaker ? wrapSpeech(this, text) : text };
+        this._textState = { index: 0, text: wrapSpeech(this, text) };
         this.newPage(this._textState);
         this.updatePlacement();
         this.updateBackground();
@@ -656,7 +667,8 @@
         this.y = this._baseY;
         var self = this;
         this.bitmap.addLoadListener(function() {
-            var scale = Math.min(1, 238 / self.bitmap.width, 304 / self.bitmap.height);
+            var maxHeight = $gameMap.mapId() === 5 ? 265 : 304;
+            var scale = Math.min(1, 238 / self.bitmap.width, maxHeight / self.bitmap.height);
             self.scale.x = scale;
             self.scale.y = scale;
         });

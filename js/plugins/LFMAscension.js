@@ -7,19 +7,19 @@
     var unlocks = {1:28,11:29,122:30,15:31,102:32,123:33,124:34,108:35};
     var cooldowns = {28:1,29:1,30:1,31:2,32:2,33:2,34:1,35:3,36:3,37:3};
     var battlePhaseNotes = {
-        1:"Awakening • Guard after the guardian draws its blade back.",
-        2:"Corruption • Guard the shadows, then strike when the barrier drops.",
-        3:"Desperation • Guard the fracture, then attack while time is exposed."
+        1:"Awakening • Watch the blade.",
+        2:"Corruption • Watch for the barrier.",
+        3:"Desperation • Guard the collapse."
     };
     var tells = {
         24:"The Guardian raises a stone fist.",
-        38:"Time gathers around its blade. Guard against the next attack.",
+        38:"The blade glows. Guard next turn.",
         39:"Temporal Shockwave is coming. Guard now.",
         40:"The Guardian raises a crystal barrier.",
         41:"Shadow manifestations close in.",
         42:"The Guardian reaches for Peter's energy.",
         43:"Reality Collapse is coming. Guard and recover.",
-        7:"The Guardian is exposed. This is the opening."
+        7:"The Guardian is exposed. Strike now."
     };
     function flag(id) { return $gameSwitches.value(id); }
     function leader() { return $gameParty && $gameParty.leader(); }
@@ -183,8 +183,8 @@
                 actor._lfmAwakened = true;
                 actor.gainMp(Math.min(25,actor.mmp-actor.mp));
                 LFM.learn(36); LFM.learn(37);
-                this._logWindow.addText("Peter: The village is still waiting. I can hold this moment.");
-                this._logWindow.addText("Awakening • Chrono Breaker and Last Stand unlocked.");
+                this._logWindow.addText("Peter: The village is still waiting.");
+                this._logWindow.addText("Chrono Breaker and Last Stand unlocked.");
                 AudioManager.playSe({name:"Powerup",volume:75,pitch:94,pan:0});
                 $gameScreen.startFlash([186,208,255,90],24);
             }

@@ -50,14 +50,17 @@
             {title:"Emerald Hollow is safe", text:"The adventure is complete. Your journal and maps remain available."};
     };
     LFM.journalEntries = function() {
-        var entries = Object.keys(archive()).map(function(key) { return archive()[key]; });
+        // The relay entry below includes the current order and the penalty.
+        var entries = Object.keys(archive()).filter(function(key) {
+            return key !== "relay-echo";
+        }).map(function(key) {return archive()[key];});
         var recorded = [76,77,78,79].map(function(id,index) {
             return flag(id) ? $gameVariables.value(5+index) : "•";
         });
         entries.unshift({title:"Chamber PIN",category:"Clues",
             text:recorded.join("   ") + "   |   Digits appear here as Peter reads each waymark."});
         if (flag(15)) entries.push({title:"Pillar order",category:"Clues",
-            text:"Sky, roots, ember. Blue, green, red. The chamber's ancient seal uses the same order."});
+            text:"Sky, forest, flame. Blue, green, red. The chamber's ancient seal uses the same order."});
         if (flag(16)) entries.push({title:"Crystal Calibration",category:"Preparation",
             text:"Carry it to the center control panel. Recharge at the spring and save before entering the chamber."});
         if (flag(34)) entries.push({title:"Relay echo",category:"Clues",
@@ -134,7 +137,7 @@
         }
         return entries;
     };
-    Scene_LFMJournal.prototype.pageCount = function() { return Math.max(1,Math.ceil(this.entries().length/4)); };
+    Scene_LFMJournal.prototype.pageCount = function() { return Math.max(1,Math.ceil(this.entries().length/3)); };
     Scene_LFMJournal.prototype.refresh = function() {
         var win = this._book;
         win.contents.clear();
@@ -146,7 +149,7 @@
         win.drawText((this._page+1)+" / "+this.pageCount(),0,8,win.contentsWidth(),"right");
         win.contents.fillRect(0,56,win.contentsWidth(),1,"#596772");
         var y = 67;
-        this.entries().slice(this._page*4,this._page*4+4).forEach(function(entry) {
+        this.entries().slice(this._page*3,this._page*3+3).forEach(function(entry) {
             win.contents.fontSize = 22;
             win.changeTextColor("#ebcb89");
             win.drawText(entry.title,0,y,win.contentsWidth());

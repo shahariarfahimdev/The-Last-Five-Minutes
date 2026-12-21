@@ -13,7 +13,7 @@
             ["","When the bells rang again, people left their doors open."],
             ["PETER'S JOURNAL","I thought I had to save the village. I didn't know how much of it I would carry with me."],
             ["THE LAST FIVE MINUTES","A game by Shahariar Fahim"],
-            ["CREDITS","Built with RPG Maker MV. Uses licensed RPG Maker terrain, sound and engine assets, and original illustrated art."]
+            ["CREDITS","RPG Maker MV engine and assets. Project illustrations include ImageGen artwork. Codex assisted with the final release. See credits.txt."]
         ]
     };
 
@@ -127,7 +127,7 @@
             "Use Enter or Z to interact and advance. Escape or X opens the menu, goes back, or skips the story cinematics.",
             "Journal and Maps are in the pause menu. Select a Journal tab again to turn its page. Touch works where supported."],
         credits: ["Credits","The Last Five Minutes","Game by Shahariar Fahim. Built with RPG Maker MV.",
-            "RPG Maker MV assets used under their included license. Original illustrations and visual production accompany the Windows build."]
+            "RPG Maker MV assets and project artwork, including ImageGen illustrations. Codex assisted with the final release. See credits.txt."]
     };
     var pageKey = "help";
     function TitlePage() { this.initialize.apply(this,arguments); }

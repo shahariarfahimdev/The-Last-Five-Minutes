@@ -8,8 +8,8 @@
     var ink = '#f4f0e7';
     var dim = '#a7bbc2';
     var icons = {attack:76, skill:68, guard:81, item:176};
-    var enemyPortraits = {21:3,22:4,23:5,24:6};
-    var enemyLabels = {21:'Forest Tiger',22:'Cave Snake',23:'Shadow Fox',24:'Guardian'};
+    var enemyPortraits = {21:3,22:4,23:5,24:6,25:6};
+    var enemyLabels = {21:'Forest Tiger',22:'Cave Snake',23:'Shadow Fox',24:'Guardian',25:'Sentinel'};
 
     function plate(bitmap,width,height) {
         bitmap.fillRect(0,0,width,height,'#121e28');
@@ -181,6 +181,18 @@
         this.refreshStatus();
         this._statusWindow.open();
         this.commandFight();
+    };
+
+    Window_BattleLog.prototype.standardFontSize = function() { return 20; };
+
+    // Plain battle cues must fit beside the turn strip. Keep MV escape codes intact.
+    var drawLogLine = Window_BattleLog.prototype.drawLineText;
+    Window_BattleLog.prototype.drawLineText = function(index) {
+        var text = this._lines[index];
+        if (/[\\\x1b]/.test(text)) return drawLogLine.call(this, index);
+        var rect = this.itemRectForText(index);
+        this.resetFontSettings();
+        this.drawText(text, rect.x, rect.y, rect.width);
     };
 
     Window_BattleLog.prototype.windowWidth = function() {
