@@ -1,45 +1,67 @@
 # The Last Five Minutes
 
-**Cinematic Edition · Shahariar Fahim · Windows v1.0.0-final**
+**Cinematic Edition** · A single-player fantasy RPG by [Shahariar Fahim](https://github.com/shahariarfahimdev)
 
-The village bells have stopped. Peter has time to talk to his neighbors, prepare for the forest and work out why the Crystal Heart is failing. Once the Engineer finishes the briefing in the Final Chamber, he has five minutes to bring it back.
+**[▶ Play in your browser](https://shahariarfahimdev.github.io/The-Last-Five-Minutes/)**　 ·　 [Player guide](PLAYER-GUIDE.txt)　 ·　 [Credits](CREDITS.md)
 
-![Windows title screen](docs/screenshots/title-screen.png)
+The bells of Emerald Hollow have gone silent. Before dawn, a broken transmission wakes Peter with news that the Crystal Heart is failing. He can spend all morning asking neighbors for clues. Once the Engineer finishes the final briefing, he has **five minutes** to save the valley.
 
-## Play on Windows
+<p align="center">
+  <a href="https://shahariarfahimdev.github.io/The-Last-Five-Minutes/">
+    <img src="docs/screenshots/title-screen.png" width="620" alt="Play The Last Five Minutes — Emerald Hollow at dawn">
+  </a>
+</p>
 
-1. Extract the entire `The_Last_Five_Minutes_Windows.zip` into a writable folder.
-2. Open `TheLastFiveMinutes` and double-click `Game.exe`. The archive includes the NW.js player and the game assets.
-3. Start a new game. Check Peter’s satchel, leave by the south door and find the Elder at the shrine.
+## Start in Emerald Hollow
 
-Use the arrows to walk, Shift to dash, Enter to interact and Esc to open the field menu or go back. Check **Journal** for clues and **Maps** for the current destination. Save before the final briefing. The [player guide](PLAYER-GUIDE.txt) covers equipment, combat, checkpoints and troubleshooting.
+Choose **New Game**, check the satchel beside Peter’s bed and walk south through the door. Look for the Elder at the shrine. Before you leave the village, read the first waymark.
 
-## From the village to the Heart
+| Emerald Hollow | Crystal Caverns |
+| :---: | :---: |
+| ![Peter in the village square](docs/screenshots/village.png) | ![The crystal pillars inside the caverns](docs/screenshots/caverns.png) |
+| **The route through the valley** | **The Chronos Guardian** |
+| ![The world map with discovered waymarks](docs/screenshots/route.png) | ![Peter choosing a command during the final battle](docs/screenshots/guardian.png) |
 
-![The route as shown in the field menu](docs/screenshots/route.png)
+## What changes on each run
 
-- Visit six village interiors and follow the road through Tiger’s Territory, Forest Trail, Crystal Caverns and Shadow Cave. There are twelve maps in all.
-- Find four waymarks. Each supplies a digit of the PIN generated for this adventure. Review the digits in the Journal or on the Chamber PIN Note.
-- Open the seal, power three generators and repeat the relay signal. Incorrect seal and relay responses cost 45 and 30 seconds respectively.
-- Watch the Chronos Guardian’s cues. The clock runs while you choose an action and holds during locked battle animations, field menus and dialogue. After the battle, vent the core and activate the Heart. The return relay takes you back to Emerald Hollow.
+A new adventure generates a four-digit PIN. Each waymark reveals one digit, and the **Journal** keeps the discoveries in order. Across 12 maps, Peter follows tiger tracks, tunes crystal pillars and learns how to restore power to the Heart.
 
-![Peter faces the Chronos Guardian](docs/screenshots/guardian.png)
+In the Final Chamber, time passes while you move or choose a battle command. Dialogue, field menus and locked battle animations pause the clock. A wrong seal answer costs 45 seconds. A missed relay costs 30. **Retry Final Chamber** restores the supplies you brought in.
 
-## How the game is organized
+## Controls
 
-RPG Maker MV loads JSON map events and JavaScript plugins. In the Windows distribution, `package.json` starts `index.html` at 816 × 624. The editor project marker reads 1.6.3.
-
-| Location | Contents |
+| Action | Input |
 | --- | --- |
-| `data/` | Map data, including the village in Map001 and its interiors in Map007 through Map012 |
-| `js/plugins/` | Project scripts. LFMQuest tracks digits, LFMChronicle keeps the journal and checkpoints, and LFMJourney handles mechanisms and homecoming. LastFiveMinutesMV owns the countdown. |
-| `web/` | Browser distribution with its own database, assets and plugin manifest. See `web/data/System.json` for the menu configuration. |
-| `docs/screenshots/` | Gameplay captures from Windows |
+| Move or choose a command | Arrow keys |
+| Dash | Hold Shift while moving |
+| Talk, examine or confirm | Enter, Z or Space |
+| Open the field menu or go back | Esc or X |
+| Walk to a tile or select a command | Click or tap |
+| Turn a Journal page | Q or W |
 
-The root contains a source snapshot. Use the full private project for editing in RPG Maker MV. To preview the browser export locally, run `python -m http.server 8080 --bind 127.0.0.1 --directory web` and open <http://127.0.0.1:8080/>. The existing Pages workflow targets `web/`, which also holds the Vercel configuration.
+The browser link opens the published edition. The screenshots show the Windows build on this branch. For Windows, extract the complete game ZIP and open `TheLastFiveMinutes/Game.exe`. See the [player guide](PLAYER-GUIDE.txt) for saving, checkpoints and troubleshooting.
 
-## Release status and credits
+## Run this branch locally
 
-An automated Windows playthrough reached the homecoming, credits and results. Testing on a separate PC without the editor and a complete browser playthrough remain open. The Windows archive is distributed separately. This branch has no new public release.
+With Python 3 installed, run the following command from the repository root.
 
-Shahariar Fahim directed the project and edited the village houses and other parts of the game in RPG Maker MV. He used OpenAI Codex for the initial build, eleven custom plugins and subsequent revisions. The game includes stock MV resources, project artwork and ImageGen contributions. Codex also performed automated testing and prepared the documentation. See [credits](credits.txt) for component sources and attribution limits and [the notice](NOTICE.md) for engine terms.
+```sh
+python -m http.server 8080 --bind 127.0.0.1 --directory web
+```
+
+Open [localhost:8080](http://127.0.0.1:8080/) in a browser. The [web folder](web/) contains the playable export. The repository root contains a source snapshot for reviewing map events and JavaScript.
+
+## Inside the project
+
+| System | Source |
+| --- | --- |
+| Village, dungeons and interiors | [RPG Maker MV map data](data/) |
+| Waymarks and the keypad | [LFMQuest.js](js/plugins/LFMQuest.js) |
+| Journal and checkpoints | [LFMChronicle.js](js/plugins/LFMChronicle.js) |
+| Chamber mechanisms and homecoming | [LFMJourney.js](js/plugins/LFMJourney.js) |
+| Countdown and retries | [LastFiveMinutesMV.js](js/plugins/LastFiveMinutesMV.js) |
+| Combat phases and skill progression | [LFMAscension.js](js/plugins/LFMAscension.js) |
+
+## Credits
+
+[See full credits and sources](CREDITS.md) for development contributions, plugin authors, artwork, music, fonts and software licenses.
