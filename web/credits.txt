@@ -1,0 +1,174 @@
+THE LAST FIVE MINUTES — CINEMATIC EDITION
+Windows release v1.0.0-final
+CST 4701 — Game Programming, Fall 2026
+
+PROJECT DEVELOPMENT
+
+Game design and development
+Shahariar Fahim, New York City College of Technology
+Project repository
+https://github.com/shahariarfahimdev/The-Last-Five-Minutes
+
+The game’s maps, event dialogue, puzzles and battle data come from the
+Cinematic Edition project. The release builds on the project’s existing
+JavaScript and Windows package.
+
+ENGINE AND ASSETS
+
+Made with RPG Maker MV.
+©Gotcha Gotcha Games Inc./YOJI OJIMA 2015
+RPG MAKER is a registered trademark or trademark owned by Gotcha Gotcha Games Inc.
+Original MV notice, ©2015 KADOKAWA CORPORATION./YOJI OJIMA
+
+RPG Maker MV software and material terms
+https://www.rpgmakerofficial.com/en/support/rule/
+
+Do not extract RPG Maker programs or materials from this game to distribute
+or alter them. Do not extract RPG Maker materials for use in another game.
+These restrictions apply to free and paid distribution. The separate
+open-source licenses listed below govern their respective components.
+
+Character sprites, tilesets, backgrounds, portraits and animations
+The MV NewData set supplies Peter’s Actor1 walking sprite, village and
+interior tiles, cave and dungeon tiles, battle backgrounds, stock faces,
+system graphics, icons and animation sheets. The release includes 251 PNGs
+from this set in img/ and the MV application icon in icon/.
+
+Music and sound
+The soundtrack, ambient loops, musical cues and effects come from RPG
+Maker MV’s NewData audio library. The game uses Battle1, Dungeon1–3,
+Theme6 and Town1–2, alongside cues such as Bell2 and Decision2. The
+Windows package also carries the three stock Ship tracks referenced in
+the system database. The files establish the MV collection as their
+source. Individual performer and composer credits are unverified.
+
+PROJECT ILLUSTRATIONS AND AI ASSISTANCE
+
+The project’s ART-NOTES.txt credits OpenAI ImageGen for the following art.
+
+  EmeraldHollowDawn.png                 Title illustration
+  LFM_PeterBattle.png                   Peter’s battle portrait
+  TrailTiger.png, TrailViper.png        Tiger and snake
+  TrailFox.png, ChamberGuardian.png     Fox and guardian
+  LFM_StoryFaces.png                    Elder and Engineer portraits
+  $LFM_Deer.png, $LFM_Monkey.png        Deer and macaque movement
+
+Peter’s dialogue portrait uses a character reference supplied with the
+project. Its original artist and separate license are unverified. Other
+graphics, including the route atlas, chamber plan, gates and remaining
+animal sprites, come from the submitted project. Their individual artists
+and separate licenses are unverified. The project’s repository preserves
+the same image files.
+
+OpenAI Codex assisted with the release audit, JavaScript and event fixes,
+Windows runtime repair, automated playtesting, screenshot capture and
+preparation of the guide, credits, presentation and design document.
+Earlier AI involvement in individual scripts is unverified.
+
+PLUGINS
+
+RPG Maker MV supplies these two plugins in NewData/js/plugins/.
+The installed copies carry their authors’ headers. Neither header specifies
+a separate license.
+
+  Community_Basic.js       RM CoreScript team, display and cache settings
+  CustomLogo.js v1.0.0     nz_prism, startup logo
+
+The following scripts come from the project’s js/plugins/ directory.
+LastFiveMinutesMV.js and LFMQuest.js credit “The Last Five Minutes” in
+their headers. The remaining scripts carry no individual author credit.
+The project files provide no separate version or license for these scripts.
+
+  LastFiveMinutesMV.js     Dialogue, countdown and chamber retry
+  LFMQuest.js              Waymarks, keypad and guides
+  LFMCombat.js             Target selection and battle effects
+  LFMForest.js             Tiger movement, tracks and guides
+  LFMBattleInterface.js    Turn order, commands and gauges
+  LFMRoute.js              Maps, area progress and Heal
+  LFMHollow.js             Village lighting and title lettering
+  LFMChronicle.js          Journal, checkpoints and results
+  LFMJourney.js            Cave mechanisms, seal and relay signal
+  LFMStoryDirector.js      Cinematics, title pages and settings
+  LFMAscension.js          Skills, cooldowns and Guardian phases
+
+FONTS
+
+M+ 1m regular, version 1.059
+Copyright(c) 2014 M+ FONTS PROJECT
+MV NewData, fonts/mplus-1m-regular.ttf
+Legacy mplus Font License, https://spdx.org/licenses/mplus.html
+
+The title and story cards request Georgia from the player’s system.
+The game distributes only the M+ font file.
+
+WINDOWS PLAYER AND JAVASCRIPT LIBRARIES
+
+RPG Maker MV supplies the Windows player in its nwjs-win deployment set.
+NW.js 0.29.0 uses Chromium 65 and Node.js 9.7.1.
+https://nwjs.io/blog/v0.29.0/
+See credits.html beside Game.exe for bundled component notices.
+
+The following MIT notices cover their respective projects. For libraries
+without version headers, the links identify upstream projects. Exact
+upstream revisions of those installed files remain unverified.
+
+RPG Maker MV CoreScript
+Copyright (c) 2015 KADOKAWA CORPORATION./YOJI OJIMA
+https://github.com/rpgtkoolmv/corescript
+
+NW.js, upstream project notice
+Copyright (c) 2011-2019 NW.js Authors
+Copyright (c) 2011-2019 The Chromium Authors
+Copyright (c) 2011-2018 Intel Corp
+https://github.com/nwjs/nw.js/blob/main/LICENSE
+
+PixiJS v4.5.4, js/libs/pixi.js
+Copyright (c) 2013-2016 Mathew Groves, Chad Engler
+https://raw.githubusercontent.com/pixijs/pixijs/v4.5.4/LICENSE
+
+pixi-tilemap and pixi-picture, js/libs/
+Copyright (c) 2015 Ivan Popelyshev
+https://raw.githubusercontent.com/pixijs/pixi-tilemap/master/LICENSE
+https://raw.githubusercontent.com/pixijs/pixi-picture/master/LICENSE
+
+FPSMeter 0.3.1, Darsain, js/libs/fpsmeter.js
+https://github.com/darsain/fpsmeter
+
+iphone-inline-video and its embedded intervalometer, Federico Brigante
+js/libs/iphone-inline-video.browser.js
+https://github.com/fregante/iphone-inline-video
+https://github.com/fregante/intervalometer
+
+MIT license text
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+Additional library
+LZ-String by pieroxy, js/libs/lz-string.js, from MV NewData.
+The bundled minified file omits its version and license. Upstream changed
+licenses at 1.4.5, so the exact license for this copy remains unverified.
+https://github.com/pieroxy/lz-string/blob/master/CHANGELOG.md
+
+DOCUMENTATION AND TUTORIALS
+
+The final review consulted RPG Maker MV Help and the software notices
+above. The project records identify no specific development tutorial.
+https://rpgmakerofficial.com/product/MV_Help/page/01_06.html
+https://rpgmakerofficial.com/product/MV_Help/page/01_11_04.html
+https://rpgmakerofficial.com/product/MV_Help/page/01_11_09.html

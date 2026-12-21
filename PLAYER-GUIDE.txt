@@ -1,64 +1,98 @@
 THE LAST FIVE MINUTES — CINEMATIC EDITION
-An RPG Maker MV adventure by Shahariar Fahim
+Shahariar Fahim
+CST 4701 — Game Programming
+Windows edition, v1.0.0-final
 
-PLAY ON WINDOWS
-Extract the entire ZIP into a folder. Open Game.exe inside the extracted
-TheLastFiveMinutes folder. Play.cmd is an alternate launcher. Choose
-New Game to see Peter's opening and generate a fresh chamber code.
+The bells in Emerald Hollow have gone quiet. A broken message wakes Peter
+before dawn. Follow the clues left along the old road and restore the
+Crystal Heart that keeps the valley warm.
+
+START THE GAME
+
+1. In Windows File Explorer, right-click The_Last_Five_Minutes_Windows.zip.
+   Choose Extract All, pick a folder where you can save files, and let the
+   entire archive finish extracting.
+2. Open the extracted TheLastFiveMinutes folder. Keep Game.exe, the DLLs
+   and all the subfolders together. The game includes its Windows player.
+3. Double-click Game.exe and choose New Game. The first clock you need
+   to beat is in the Final Chamber. Take your time in the village.
 
 CONTROLS
-Arrow keys move. Hold Shift to dash. Enter, Z, or Space confirms and
-interacts. Esc or X opens the field menu or goes back. You can click or
-tap destinations, commands, and the dialogue skip prompt when available.
-Settings includes separate audio levels and the Reduce Flashes option.
 
-YOUR FIRST MORNING
-Peter wakes in his house. Read the bedside journal, check the travel
-satchel, and take the south door. The Elder is at the central shrine.
-Enter the cottages and speak to their residents for supplies, combat
-lessons, and route clues. The village well restores HP and MP.
+Arrow keys          Move Peter or highlight a command.
+Shift + arrows      Dash. With Always Dash on, hold Shift to walk.
+Enter, Z or Space   Talk, inspect, advance dialogue or confirm a choice.
+Esc or X            Open the field menu or go back. During the opening
+                    and closing title cards, this skips the sequence.
+Left click          Walk to a tile, interact with a target or select a command.
+Right click         Open the field menu or go back.
+F4                  Switch between windowed and full-screen play.
 
-JOURNAL AND MAPS
-Open Journal for current objectives, conversations, discoveries,
-combat lessons, and puzzle clues. Open Maps to see the route, area
-progress, and the chamber floor plan. Four numbered waymarks fill the
-Chamber PIN Note under Item > Key Item. The Journal also records the
-digits. The PIN changes each time you start a new game.
+The engine also maps one-finger taps to selection and two-finger taps to
+Back on touch displays. With an XInput controller, use the D-pad to move,
+A to confirm, B to cancel, X to dash and Y to open the menu.
 
-COMBAT AND HEALING
-Attack uses your weapon. Magic and Techniques use the resources shown
-beside each ability. Guard reduces damage and recovers MP. Item uses
-supplies from your inventory. Use Healing Potions from Item outside
-battle whenever you have them, or use the field menu's Heal command.
-Find or earn supplies as you explore. Watch enemy cues and let a heavy
-strike pass before committing to a counterattack.
+YOUR FIRST STEPS
 
-THE ROAD TO THE CHAMBER
-Cross the bridge in Tiger's Territory. Follow the Forest Trail waymarks
-to the cave entrance. Bring the cavern calibration with you. In Shadow
-Cave, face the orange brazier beside the stairs and press Enter to
-light your torch. Any orange brazier works without collecting supplies.
-Follow the lights, then pull the west counterweight lever before the
-east. Each turns green once latched. The Dusk Sentinel guards the last digit.
+Check Peter’s travel satchel, then take the south door. Find the Elder by
+the village shrine. Stand next to a person or object, face it and press
+Enter. Neighbors can teach you skills or point you toward supplies.
 
-THE FIVE-MINUTE CHAMBER
-Read the Engineer's briefing. The clock starts when control returns
-to Peter. Time runs during exploration and combat decisions, and
-pauses during menus, cutscenes, and locked battle animations.
-A wrong seal answer costs 45 seconds. A wrong relay costs 30 seconds.
-Open the ancient seal, restore all three generators, and reproduce
-the signal shown by the panel. The Journal keeps the relay sequence.
-Defeat the Chronos Guardian, vent the core, and restore the Heart.
+Open Journal from the field menu for your next objective. Discoveries
+records clues, and Field Guide covers combat and preparation. Select the
+same tab again to turn the page, or use Q and W. In Maps, use Left and
+Right to switch views. The Chamber tab appears once you reach that area.
 
-SAVES, RETRY, AND HOMECOMING
-The field menu allows manual saving outside the timed attempt.
-Continue Game opens your manual saves or resumes the latest automatic
-checkpoint if there are no manual saves. If the chamber attempt fails, Retry Final
-Chamber returns you to its entry state with the original entry supplies.
-After restoring the Heart, use the return relay and walk to the Elder.
-The credits lead to your results and options to explore or restart.
+COMBAT AND RECOVERY
 
-EDIT THE GAME
-Open Game.rpgproject in RPG Maker MV. The folder includes the map data,
-scripts, artwork, audio, and the Windows player. The exterior village
-is Map001, and Maps 007 through 012 are the village interiors.
+Watch the enemy’s cue before choosing a command. Attack uses your weapon.
+Magic and Techniques show their costs. Guard reduces incoming damage and
+restores 6 MP. A Healing Potion restores up to 140 HP. In battle, choose
+Item to use one. Outside battle, Heal uses a potion first, then Healing
+Light if Peter knows it and can cast it. Open Equip to change gear.
+The village well restores HP and MP.
+
+FOLLOW THE CLUES
+
+Four numbered waymarks each supply a digit. A new game generates a new
+PIN. Highlight the Chamber PIN Note under Item > Key Item to review your
+digits. A question mark means you still need that waymark. At the keypad,
+type the digits or use Left and Right to select a position and Up and Down
+to change its value. Press Enter to submit or Esc to step away.
+
+Bring the Old Gate Pass and the Crystal Calibration. In Shadow Cave, face
+an orange brazier and press Enter to light your torch. If you get stuck,
+check the Journal and the progress view in Maps.
+
+THE FINAL FIVE MINUTES
+
+The Engineer’s briefing comes first. The five-minute clock runs while
+you explore the chamber and choose actions in battle. Field menus,
+dialogue and locked battle animations pause it. A wrong seal answer
+costs 45 seconds. A wrong relay costs 30 seconds and resets the sequence.
+
+Restore power and watch the signal at the panel. Your Journal keeps the
+relay order. After the last fight, the clock still runs. Follow the
+Engineer’s instructions through the final activation.
+
+SAVE AND RETRY
+
+Choose Save in the field menu before entering the chamber. Saving is
+disabled during the timed attempt. Continue Game opens your manual saves.
+If none exist, it can resume the latest automatic checkpoint.
+
+On defeat or timeout, Retry Final Chamber restores your entry supplies
+and starts the chamber again. Latest Checkpoint returns you to an earlier
+area when a checkpoint is available. Restart Adventure begins a new game.
+Keep the save folder with the game if you move it to another location.
+
+TROUBLESHOOTING
+
+If a file is missing or the game won’t start, extract the complete ZIP
+again into a new folder and launch Game.exe there. If saving fails, move
+the full game folder to a location where you can write files. If the game
+is quiet, check the volume sliders under Settings. Reduced Flashes is also
+available there.
+
+See credits.txt for the people, artwork, software and licenses behind the
+game. The Windows player’s component notices are in credits.html.
