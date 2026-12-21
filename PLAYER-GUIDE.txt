@@ -94,5 +94,5 @@ the full game folder to a location where you can write files. If the game
 is quiet, check the volume sliders under Settings. Reduced Flashes is also
 available there.
 
-See credits.txt for the people, artwork, software and licenses behind the
-game. The Windows player’s component notices are in credits.html.
+The Windows package includes credits.txt and credits.html beside Game.exe.
+In this repository, see docs/credits/ for full attribution and sources.

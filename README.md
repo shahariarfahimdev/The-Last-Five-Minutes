@@ -2,7 +2,7 @@
 
 **Cinematic Edition** · A single-player fantasy RPG by [Shahariar Fahim](https://github.com/shahariarfahimdev)
 
-**[▶ Play in your browser](https://shahariarfahimdev.github.io/The-Last-Five-Minutes/)**　 ·　 [Player guide](PLAYER-GUIDE.txt)　 ·　 [Credits](CREDITS.md)
+**[▶ Play in your browser](https://shahariarfahimdev.github.io/The-Last-Five-Minutes/)**　 ·　 [Player guide](PLAYER-GUIDE.txt)
 
 The bells of Emerald Hollow have gone silent. Before dawn, a broken transmission wakes Peter with news that the Crystal Heart is failing. He can spend all morning asking neighbors for clues. Once the Engineer finishes the final briefing, he has **five minutes** to save the valley.
 
@@ -61,7 +61,3 @@ Open [localhost:8080](http://127.0.0.1:8080/) in a browser. The [web folder](web
 | Chamber mechanisms and homecoming | [LFMJourney.js](js/plugins/LFMJourney.js) |
 | Countdown and retries | [LastFiveMinutesMV.js](js/plugins/LastFiveMinutesMV.js) |
 | Combat phases and skill progression | [LFMAscension.js](js/plugins/LFMAscension.js) |
-
-## Credits
-
-[See full credits and sources](CREDITS.md) for development contributions, plugin authors, artwork, music, fonts and software licenses.
