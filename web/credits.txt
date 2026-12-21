@@ -4,13 +4,17 @@ New York City College of Technology, CUNY
 
 PROJECT DIRECTION AND DEVELOPMENT
 
-Shahariar Fahim directed the project and requested changes throughout
-development. OpenAI Codex built the game under
-his direction and implemented successive revisions. That work included
-the RPG Maker MV project, map events, dialogue, puzzles, combat, interface
-and eleven project-specific JavaScript plugins. Codex also prepared the
-Windows release, ran automated tests, captured gameplay and prepared the
-design document, presentation, speaker notes and source records.
+I developed The Last Five Minutes in RPG Maker MV. I edited the village
+houses and made other changes directly in the editor. I also directed
+the project and requested revisions as the game took shape.
+
+I used OpenAI Codex to create the initial playable build and implement
+the eleven custom JavaScript plugins. Codex also worked on maps, events,
+dialogue, puzzles, combat and the interface. It prepared the Windows
+release, ran automated tests, captured gameplay and prepared the design
+document, credits, presentation and speaker notes.
+
+Shahariar Fahim
 
 OpenAI ImageGen contributed artwork as detailed below. The records do
 not identify a specific model version for the earlier work.
